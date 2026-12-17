@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1180" viewBox="0 0 1600 1180">
+<rect width="1600" height="1180" fill="#0E0D10"/>
+<rect x="24" y="24" width="1552" height="1132" rx="18" fill="none" stroke="#2A2730" stroke-width="2"/>
+<text x="64" y="100" font-family="DejaVu Sans Mono, monospace" font-size="58" font-weight="bold" fill="#F2EDE3">BASQUIAT</text>
+<text x="64" y="144" font-family="DejaVu Sans Mono, monospace" font-size="24" fill="#847D8D">Omarchy dark palette · colors.toml</text>
+<g><rect x="64" y="190" width="353" height="115" rx="12" fill="#ECB923" stroke="#2A2730" stroke-width="1.5"/>
+<text x="82" y="265" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#0E0D10">accent</text>
+<text x="82" y="291" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#0E0D10" opacity="0.85">#ECB923</text></g>
+<g><rect x="437" y="190" width="353" height="115" rx="12" fill="#2E2A5C" stroke="#2A2730" stroke-width="1.5"/>
+<text x="455" y="265" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">selection</text>
+<text x="455" y="291" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#2E2A5C</text></g>
+<g><rect x="810" y="190" width="353" height="115" rx="12" fill="#847D8D" stroke="#2A2730" stroke-width="1.5"/>
+<text x="828" y="265" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">muted</text>
+<text x="828" y="291" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#847D8D</text></g>
+<g><rect x="1183" y="190" width="353" height="115" rx="12" fill="#ECB923" stroke="#2A2730" stroke-width="1.5"/>
+<text x="1201" y="265" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#0E0D10">splash_accent</text>
+<text x="1201" y="291" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#0E0D10" opacity="0.85">#ECB923</text></g>
+<g><rect x="64" y="325" width="353" height="115" rx="12" fill="#F2EDE3" stroke="#2A2730" stroke-width="1.5"/>
+<text x="82" y="400" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#0E0D10">splash_foreground</text>
+<text x="82" y="426" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#0E0D10" opacity="0.85">#F2EDE3</text></g>
+<g><rect x="437" y="325" width="353" height="115" rx="12" fill="#E0453A" stroke="#2A2730" stroke-width="1.5"/>
+<text x="455" y="400" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">splash_error</text>
+<text x="455" y="426" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#E0453A</text></g>
+<g><rect x="810" y="325" width="353" height="115" rx="12" fill="#0E0D10" stroke="#2A2730" stroke-width="1.5"/>
+<text x="828" y="400" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">background</text>
+<text x="828" y="426" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#0E0D10</text></g>
+<g><rect x="1183" y="325" width="353" height="115" rx="12" fill="#09080B" stroke="#2A2730" stroke-width="1.5"/>
+<text x="1201" y="400" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">dark_background</text>
+<text x="1201" y="426" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#09080B</text></g>
+<g><rect x="64" y="460" width="353" height="115" rx="12" fill="#050407" stroke="#2A2730" stroke-width="1.5"/>
+<text x="82" y="535" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">darker_background</text>
+<text x="82" y="561" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#050407</text></g>
+<g><rect x="437" y="460" width="353" height="115" rx="12" fill="#1A1820" stroke="#2A2730" stroke-width="1.5"/>
+<text x="455" y="535" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">lighter_background</text>
+<text x="455" y="561" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#1A1820</text></g>
+<g><rect x="810" y="460" width="353" height="115" rx="12" fill="#F2EDE3" stroke="#2A2730" stroke-width="1.5"/>
+<text x="828" y="535" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#0E0D10">foreground</text>
+<text x="828" y="561" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#0E0D10" opacity="0.85">#F2EDE3</text></g>
+<g><rect x="1183" y="460" width="353" height="115" rx="12" fill="#8C8493" stroke="#2A2730" stroke-width="1.5"/>
+<text x="1201" y="535" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">dark_foreground</text>
+<text x="1201" y="561" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#8C8493</text></g>
+<g><rect x="64" y="595" width="353" height="115" rx="12" fill="#D8D1C4" stroke="#2A2730" stroke-width="1.5"/>
+<text x="82" y="670" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#0E0D10">light_foreground</text>
+<text x="82" y="696" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#0E0D10" opacity="0.85">#D8D1C4</text></g>
+<g><rect x="437" y="595" width="353" height="115" rx="12" fill="#FFFDF7" stroke="#2A2730" stroke-width="1.5"/>
+<text x="455" y="670" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#0E0D10">bright_foreground</text>
+<text x="455" y="696" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#0E0D10" opacity="0.85">#FFFDF7</text></g>
+<g><rect x="810" y="595" width="353" height="115" rx="12" fill="#E0453A" stroke="#2A2730" stroke-width="1.5"/>
+<text x="828" y="670" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">red</text>
+<text x="828" y="696" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#E0453A</text></g>
+<g><rect x="1183" y="595" width="353" height="115" rx="12" fill="#F0C43A" stroke="#2A2730" stroke-width="1.5"/>
+<text x="1201" y="670" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#0E0D10">yellow</text>
+<text x="1201" y="696" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#0E0D10" opacity="0.85">#F0C43A</text></g>
+<g><rect x="64" y="730" width="353" height="115" rx="12" fill="#E8823C" stroke="#2A2730" stroke-width="1.5"/>
+<text x="82" y="805" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">orange</text>
+<text x="82" y="831" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#E8823C</text></g>
+<g><rect x="437" y="730" width="353" height="115" rx="12" fill="#9BB05A" stroke="#2A2730" stroke-width="1.5"/>
+<text x="455" y="805" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">green</text>
+<text x="455" y="831" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#9BB05A</text></g>
+<g><rect x="810" y="730" width="353" height="115" rx="12" fill="#58A8A8" stroke="#2A2730" stroke-width="1.5"/>
+<text x="828" y="805" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">cyan</text>
+<text x="828" y="831" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#58A8A8</text></g>
+<g><rect x="1183" y="730" width="353" height="115" rx="12" fill="#7B77EA" stroke="#2A2730" stroke-width="1.5"/>
+<text x="1201" y="805" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">blue</text>
+<text x="1201" y="831" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#7B77EA</text></g>
+<g><rect x="64" y="865" width="353" height="115" rx="12" fill="#C777A8" stroke="#2A2730" stroke-width="1.5"/>
+<text x="82" y="940" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">magenta</text>
+<text x="82" y="966" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#C777A8</text></g>
+<g><rect x="437" y="865" width="353" height="115" rx="12" fill="#A87653" stroke="#2A2730" stroke-width="1.5"/>
+<text x="455" y="940" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">brown</text>
+<text x="455" y="966" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#A87653</text></g>
+<g><rect x="810" y="865" width="353" height="115" rx="12" fill="#FF6B5E" stroke="#2A2730" stroke-width="1.5"/>
+<text x="828" y="940" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">bright_red</text>
+<text x="828" y="966" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#FF6B5E</text></g>
+<g><rect x="1183" y="865" width="353" height="115" rx="12" fill="#FFD75E" stroke="#2A2730" stroke-width="1.5"/>
+<text x="1201" y="940" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#0E0D10">bright_yellow</text>
+<text x="1201" y="966" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#0E0D10" opacity="0.85">#FFD75E</text></g>
+<g><rect x="64" y="1000" width="353" height="115" rx="12" fill="#B7C96F" stroke="#2A2730" stroke-width="1.5"/>
+<text x="82" y="1075" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#0E0D10">bright_green</text>
+<text x="82" y="1101" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#0E0D10" opacity="0.85">#B7C96F</text></g>
+<g><rect x="437" y="1000" width="353" height="115" rx="12" fill="#7CC9C9" stroke="#2A2730" stroke-width="1.5"/>
+<text x="455" y="1075" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#0E0D10">bright_cyan</text>
+<text x="455" y="1101" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#0E0D10" opacity="0.85">#7CC9C9</text></g>
+<g><rect x="810" y="1000" width="353" height="115" rx="12" fill="#8F8BF0" stroke="#2A2730" stroke-width="1.5"/>
+<text x="828" y="1075" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">bright_blue</text>
+<text x="828" y="1101" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#8F8BF0</text></g>
+<g><rect x="1183" y="1000" width="353" height="115" rx="12" fill="#E093BE" stroke="#2A2730" stroke-width="1.5"/>
+<text x="1201" y="1075" font-family="DejaVu Sans Mono, monospace" font-size="21" font-weight="bold" fill="#F2EDE3">bright_magenta</text>
+<text x="1201" y="1101" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F2EDE3" opacity="0.85">#E093BE</text></g>
+</svg>
