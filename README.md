@@ -4,7 +4,7 @@ A dark Omarchy theme built from the crowned Pez dinosaur in the reference art:
 near-black sticker-sheet ground, paper-white chalk lines, crown gold, teeth red
 and tail indigo.
 
-![Basquiat color palette](palette.png)
+![Basquiat palette shown in an Omarchy terminal](palette.png)
 
 ![Basquiat wallpaper: a crowned dinosaur surrounded by crowns, alien heads, a ghost, an eye and a lightning bolt on a black sticker-sheet ground](basquiat/backgrounds/1-to-repel-ghosts.webp)
 
@@ -30,7 +30,7 @@ on activation.
 | `basquiat/colors.toml` | Full Omarchy 4.x palette, dark mode |
 | `basquiat/backgrounds/1-to-repel-ghosts.webp` | 3840×2160 wallpaper in the sticker-sheet style |
 | `basquiat/preview.png` | 1920×1080 preview illustration for the theme switcher |
-| `palette.png` | Color palette sheet generated from `colors.toml` |
+| `palette.png` | Terminal mockup showing every palette color, its hex and the ANSI 0–15 strip |
 | `src/` | Editable SVG artwork sources, palette source and a 1080p wallpaper JPEG |
 
 ## Palette
