@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160">
+  <defs>
+    <radialGradient id="vignette" cx="50%" cy="48%" r="72%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.55"/>
+    </radialGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <style>
+      .chalk { fill: none; stroke: #F2EDE3; stroke-linecap: round; stroke-linejoin: round; }
+      .gold  { fill: #ECB923; }
+      .goldline { fill: none; stroke: #ECB923; stroke-linecap: round; stroke-linejoin: round; }
+      .redline  { fill: none; stroke: #E0453A; stroke-linecap: round; stroke-linejoin: round; }
+      .body  { fill: #141118; stroke: #F2EDE3; stroke-width: 12; stroke-linejoin: round; }
+      .indigo { fill: #34328F; stroke: #F2EDE3; stroke-width: 10; stroke-linejoin: round; }
+      .rock  { font-family: "Rock Salt"; fill: #F2EDE3; }
+      .hand  { font-family: "Caveat"; fill: #F2EDE3; }
+    </style>
+  </defs>
+
+  <rect width="3840" height="2160" fill="#0B0A0D"/>
+  <rect width="3840" height="2160" filter="url(#grain)" opacity="0.05"/>
+
+  <!-- scattered chalk dust -->
+  <g class="chalk" stroke-width="4" opacity="0.45">
+    <path d="M 905 296 l 34 34 M 939 296 l -34 34"/>
+    <path d="M 1186 430 l 26 26 M 1212 430 l -26 26"/>
+    <path d="M 2210 596 l 30 -30 M 2210 566 l 30 30"/>
+    <path d="M 1490 322 l 24 24 M 1514 322 l -24 24"/>
+    <path d="M 700 1652 l 28 28 M 728 1652 l -28 28"/>
+    <path d="M 2320 1524 l 26 26 M 2346 1524 l -26 26"/>
+    <path d="M 3552 268 l 30 30 M 3582 268 l -30 30"/>
+    <path d="M 640 560 l 20 -20 M 640 540 l 20 20"/>
+  </g>
+  <g class="chalk" stroke-width="5" opacity="0.3">
+    <circle cx="1082" cy="900" r="7"/>
+    <circle cx="2010" cy="1280" r="6"/>
+    <circle cx="860" cy="1200" r="5"/>
+    <circle cx="3480" cy="1250" r="7"/>
+    <circle cx="1660" cy="1520" r="5"/>
+    <circle cx="2620" cy="300" r="6"/>
+    <path d="M 1990 420 q 18 -34 36 0 q 18 34 36 0"/>
+    <path d="M 760 1420 q 16 -30 32 0 q 16 30 32 0"/>
+    <path d="M 3060 1690 q 16 -30 32 0 q 16 30 32 0"/>
+  </g>
+
+  <!-- crown, outline -->
+  <g transform="translate(305 232) rotate(-7)">
+    <path class="chalk" stroke-width="13" d="M 0 178 L 0 42 L 74 116 L 116 20 L 160 118 L 212 42 L 212 178 Z"/>
+    <circle class="gold" cx="116" cy="14" r="9"/>
+    <circle class="gold" cx="0" cy="36" r="7"/>
+    <circle class="gold" cx="212" cy="36" r="7"/>
+    <path class="goldline" stroke-width="6" opacity="0.8" d="M -12 196 C 60 208 160 204 224 194"/>
+  </g>
+
+  <!-- alien heads row -->
+  <g class="chalk" stroke-width="10">
+    <g transform="translate(1660 170) rotate(-3)">
+      <path d="M 0 26 C 0 2 26 -10 58 -10 C 90 -10 116 2 116 26 L 116 128 C 116 154 90 168 58 168 C 26 168 0 154 0 128 Z"/>
+      <path d="M 22 52 L 40 40 L 48 58 Z" fill="#F2EDE3"/>
+      <path d="M 94 52 L 76 40 L 68 58 Z" fill="#F2EDE3"/>
+      <path d="M 30 112 q 28 16 56 0"/>
+    </g>
+    <g transform="translate(1816 178) rotate(2)">
+      <path d="M 0 26 C 0 2 26 -10 58 -10 C 90 -10 116 2 116 26 L 116 128 C 116 154 90 168 58 168 C 26 168 0 154 0 128 Z"/>
+      <path d="M 22 52 L 40 40 L 48 58 Z" fill="#F2EDE3"/>
+      <path d="M 94 52 L 76 40 L 68 58 Z" fill="#F2EDE3"/>
+      <path d="M 30 112 q 28 16 56 0"/>
+    </g>
+    <g transform="translate(1972 172) rotate(-2)">
+      <path d="M 0 26 C 0 2 26 -10 58 -10 C 90 -10 116 2 116 26 L 116 128 C 116 154 90 168 58 168 C 26 168 0 154 0 128 Z"/>
+      <path d="M 22 52 L 40 40 L 48 58 Z" fill="#F2EDE3"/>
+      <path d="M 94 52 L 76 40 L 68 58 Z" fill="#F2EDE3"/>
+      <path d="M 30 112 q 28 16 56 0"/>
+    </g>
+    <g transform="translate(2128 180) rotate(3)">
+      <path d="M 0 26 C 0 2 26 -10 58 -10 C 90 -10 116 2 116 26 L 116 128 C 116 154 90 168 58 168 C 26 168 0 154 0 128 Z"/>
+      <path d="M 22 52 L 40 40 L 48 58 Z" fill="#F2EDE3"/>
+      <path d="M 94 52 L 76 40 L 68 58 Z" fill="#F2EDE3"/>
+      <path d="M 30 112 q 28 16 56 0"/>
+    </g>
+  </g>
+
+  <!-- eye -->
+  <g transform="translate(1760 1240) rotate(-9)">
+    <path class="chalk" stroke-width="12" d="M -150 0 C -90 -84 90 -84 150 0 C 90 84 -90 84 -150 0 Z"/>
+    <circle class="chalk" stroke-width="10" cx="0" cy="0" r="34"/>
+    <circle cx="0" cy="0" r="12" fill="#F2EDE3"/>
+    <g class="chalk" stroke-width="9">
+      <path d="M -150 -22 l -34 -26"/>
+      <path d="M -100 -58 l -20 -40"/>
+      <path d="M 0 -72 l 0 -44"/>
+      <path d="M 100 -58 l 20 -40"/>
+      <path d="M 150 -22 l 34 -26"/>
+    </g>
+  </g>
+
+  <!-- lightning bolt -->
+  <g transform="translate(1210 1580) rotate(-10)">
+    <path class="chalk" stroke-width="12" fill="#ECB923" d="M 12 0 L 128 0 L 66 116 L 128 116 L 22 268 L 56 138 L 0 138 Z"/>
+    <path class="redline" stroke-width="7" d="M 12 0 L 128 0 L 66 116 L 128 116 L 22 268"/>
+  </g>
+
+  <!-- ghost -->
+  <g transform="translate(1710 1800) rotate(3)">
+    <path class="chalk" stroke-width="12" d="M -118 66 C -118 -8 -66 -64 0 -64 C 66 -64 118 -8 118 66 L 118 148
+      C 118 166 104 174 90 162 L 70 146 C 58 136 44 136 32 146 L 14 162 C 4 172 -8 172 -18 162 L -36 146
+      C -48 136 -62 136 -74 146 L -94 162 C -108 174 -118 166 -118 148 Z"/>
+    <ellipse cx="-38" cy="26" rx="17" ry="24" fill="#F2EDE3"/>
+    <ellipse cx="38" cy="26" rx="17" ry="24" fill="#F2EDE3"/>
+    <path class="chalk" stroke-width="8" d="M -24 82 q 24 20 48 0"/>
+  </g>
+
+  <!-- non-toxic tag -->
+  <g transform="translate(2930 1932) rotate(-3)">
+    <path class="goldline" stroke-width="6" opacity="0.85" d="M -8 -52 L 318 -46 L 322 44 L -4 48 Z"/>
+    <text class="hand" font-size="66" letter-spacing="3" x="6" y="14">NON-TOXIC</text>
+  </g>
+
+  <!-- asbestos corner -->
+  <g transform="translate(258 1716) rotate(-4)">
+    <text class="rock" font-size="74" letter-spacing="2" fill="#847D8D">ASBESTOS</text>
+    <g transform="translate(6 74)">
+      <path class="chalk" stroke-width="8" d="M 0 66 L 0 14 L 26 44 L 44 6 L 62 46 L 84 14 L 84 66 Z"/>
+      <text class="hand" font-size="52" fill="#ECB923" x="104" y="54">FLATS FIX.</text>
+    </g>
+  </g>
+
+  <!-- title block -->
+  <g transform="rotate(-4 760 1010)">
+    <text class="hand" font-size="70" letter-spacing="4" fill="#ECB923" x="300" y="668">RECORDED IN NEW YORK</text>
+    <path class="goldline" stroke-width="6" opacity="0.7" d="M 306 702 C 560 688 880 706 1150 692"/>
+    <text class="rock" font-size="232" x="296" y="962">TO REPEL</text>
+    <text class="rock" font-size="232" x="296" y="1224">GHOSTS</text>
+    <path class="goldline" stroke-width="11" d="M 306 1274 C 560 1252 900 1292 1218 1262"/>
+    <text class="hand" font-size="78" x="306" y="1368" fill="#847D8D">a black &amp; gold tribute</text>
+  </g>
+
+  <!-- ============ crowned dinosaur ============ -->
+  <g transform="translate(2380 470) scale(1.45)">
+    <!-- crown -->
+    <path d="M 150 185 L 150 78 L 202 136 L 234 62 L 270 138 L 318 74 L 318 188 Z"
+          fill="#ECB923" stroke="#F2EDE3" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M 163 166 L 305 166" stroke="#0B0A0D" stroke-width="5" opacity="0.35"/>
+
+    <!-- tail -->
+    <path class="indigo" d="M 505 636 C 566 658 646 690 726 732 C 806 774 864 802 902 836
+      C 866 850 812 844 754 818 C 676 786 600 746 528 712 Z"/>
+    <!-- tail spikes -->
+    <g fill="#ECB923" stroke="#E0453A" stroke-width="6" stroke-linejoin="round">
+      <path d="M 556 610 L 582 548 L 604 612 Z"/>
+      <path d="M 632 642 L 660 578 L 682 646 Z"/>
+      <path d="M 708 680 L 738 616 L 758 686 Z"/>
+      <path d="M 784 718 L 814 656 L 832 726 Z"/>
+    </g>
+
+    <!-- legs -->
+    <path class="body" d="M 356 700 L 356 878 L 414 882 L 418 742 L 452 742 L 458 866 L 514 862 L 512 690 Z"/>
+    <g class="chalk" stroke-width="7">
+      <path d="M 360 878 l 0 -22 M 386 880 l 0 -22"/>
+      <path d="M 462 868 l 0 -22 M 490 866 l 0 -22"/>
+      <path d="M 512 740 q 18 4 26 18"/>
+    </g>
+
+    <!-- body + head silhouette -->
+    <path class="body" d="M 330 202
+      C 300 208 284 224 278 248
+      L 104 250
+      C 62 252 40 276 44 308
+      C 48 342 70 362 106 358
+      L 262 354
+      C 272 374 280 394 280 414
+      L 282 470
+      C 322 488 364 502 404 522
+      C 464 552 502 602 506 662
+      L 512 700
+      L 512 726
+      L 308 730
+      C 258 700 238 630 244 560
+      L 250 470
+      C 256 438 270 414 292 400
+      Z"/>
+
+    <!-- back spikes, along the outer right contour -->
+    <g fill="#ECB923" stroke="#E0453A" stroke-width="7" stroke-linejoin="round">
+      <path d="M 296 424 L 348 448 L 366 384 Z"/>
+      <path d="M 352 476 L 408 506 L 436 442 Z"/>
+      <path d="M 414 534 L 466 572 L 506 512 Z"/>
+      <path d="M 470 592 L 516 632 L 570 586 Z"/>
+    </g>
+
+    <!-- gold snout -->
+    <path d="M 106 256 L 54 258 C 46 284 46 306 52 326 C 58 346 74 354 102 352 L 132 352 L 132 258 Z"
+          fill="#ECB923"/>
+
+    <!-- mouth -->
+    <path d="M 70 314 L 254 310" stroke="#E0453A" stroke-width="16" stroke-linecap="round"/>
+    <g fill="#F2EDE3">
+      <path d="M 84 320 L 98 320 L 91 344 Z"/>
+      <path d="M 116 320 L 130 320 L 123 344 Z"/>
+      <path d="M 148 320 L 162 320 L 155 344 Z"/>
+      <path d="M 180 320 L 194 320 L 187 344 Z"/>
+      <path d="M 212 320 L 226 320 L 219 344 Z"/>
+      <path d="M 244 320 L 258 320 L 251 344 Z"/>
+    </g>
+
+    <!-- eye -->
+    <path d="M 128 284 Q 152 264 178 282 Q 152 296 128 284 Z" fill="#F2EDE3"/>
+    <circle cx="156" cy="282" r="8" fill="#0B0A0D"/>
+    <path class="redline" stroke-width="8" d="M 120 262 L 186 258"/>
+
+    <!-- chest oval -->
+    <ellipse cx="356" cy="612" rx="62" ry="92" stroke="#E0453A" stroke-width="10" fill="none" transform="rotate(-8 356 612)"/>
+
+    <!-- arm -->
+    <path class="chalk" stroke-width="16" d="M 330 540 C 306 556 286 580 282 612"/>
+    <path class="chalk" stroke-width="8" d="M 282 612 l -18 12 M 282 612 l 4 20"/>
+
+    <!-- claw toes front -->
+    <g class="chalk" stroke-width="7">
+      <path d="M 244 700 q -10 20 2 34"/>
+      <path d="M 250 676 q -18 16 -14 34"/>
+    </g>
+  </g>
+
+  <!-- king tag near dino -->
+  <g transform="translate(2440 1900) rotate(2)">
+    <text class="hand" font-size="56" letter-spacing="5" fill="#ECB923">KING</text>
+    <path class="goldline" stroke-width="5" d="M 0 20 L 132 16"/>
+  </g>
+
+  <rect width="3840" height="2160" fill="url(#vignette)"/>
+</svg>

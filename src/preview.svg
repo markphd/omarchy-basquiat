@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="26" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    <style>
+      .mono { font-family: "JetBrainsMono Nerd Font"; }
+      .rock { font-family: "Rock Salt"; }
+      .hand { font-family: "Caveat"; }
+    </style>
+  </defs>
+
+  <image x="0" y="0" width="1920" height="1080" preserveAspectRatio="xMidYMid slice" xlink:href="background-1080.jpg"/>
+  <rect width="1920" height="1080" fill="#0B0A0D" opacity="0.16"/>
+
+  <!-- top bar -->
+  <rect x="0" y="0" width="1920" height="42" fill="#0B0A0D" opacity="0.94"/>
+  <rect x="0" y="41" width="1920" height="1" fill="#2E2A5C"/>
+
+  <rect x="26" y="11" width="24" height="20" rx="4" fill="#ECB923"/>
+  <text class="mono" x="38" y="26" font-size="13" fill="#0B0A0D" text-anchor="middle">1</text>
+  <g class="mono" font-size="13" fill="#847D8D">
+    <text x="72" y="26">2</text>
+    <text x="104" y="26">3</text>
+    <text x="136" y="26">4</text>
+    <text x="168" y="26">5</text>
+  </g>
+
+  <text class="mono" x="960" y="26" font-size="13" fill="#F2EDE3" text-anchor="middle" letter-spacing="1.5">THU 17 DEC · 12:34</text>
+
+  <g class="mono" font-size="13" fill="#847D8D" text-anchor="end" letter-spacing="1">
+    <text x="1700" y="26">VOL 42</text>
+    <text x="1790" y="26">NET</text>
+    <text x="1890" y="26" fill="#ECB923">BAT 87</text>
+  </g>
+
+  <!-- terminal -->
+  <g filter="url(#shadow)">
+    <rect x="140" y="168" width="1080" height="668" rx="14" fill="#0E0D10" stroke="#2E2A5C" stroke-width="1.5"/>
+  </g>
+  <path d="M 140 182 a 14 14 0 0 1 14 -14 L 1206 168 a 14 14 0 0 1 14 14 L 1220 214 L 140 214 Z" fill="#141118"/>
+  <rect x="140" y="213" width="1080" height="1.5" fill="#2E2A5C"/>
+  <g>
+    <circle cx="172" cy="191" r="7" fill="#E0453A"/>
+    <circle cx="198" cy="191" r="7" fill="#ECB923"/>
+    <circle cx="224" cy="191" r="7" fill="#9BB05A"/>
+    <text class="mono" x="680" y="196" font-size="13" fill="#847D8D" text-anchor="middle">m@omarchy — zsh — 96×28</text>
+  </g>
+
+  <g class="mono" font-size="19">
+    <text x="180" y="276" fill="#ECB923">m@omarchy</text>
+    <text x="318" y="276" fill="#847D8D">:</text>
+    <text x="330" y="276" fill="#7B77EA">~/dev/basquiat</text>
+    <text x="180" y="310" fill="#E0453A">$</text>
+    <text x="204" y="310" fill="#F2EDE3">omarchy theme set basquiat</text>
+    <text x="204" y="344" fill="#9BB05A">Theme applied · basquiat</text>
+    <text x="180" y="388" fill="#E0453A">$</text>
+    <text x="204" y="388" fill="#F2EDE3">ls</text>
+    <text x="204" y="422" fill="#847D8D">README.md   backgrounds   colors.toml   preview.png</text>
+    <text x="180" y="466" fill="#E0453A">$</text>
+    <text x="204" y="466" fill="#F2EDE3">cat colors.toml</text>
+
+    <text x="204" y="510" fill="#ECB923">accent</text>
+    <text x="396" y="510" fill="#F2EDE3">#ECB923</text>
+    <text x="564" y="510" fill="#847D8D">crown gold</text>
+
+    <text x="204" y="544" fill="#E0453A">red</text>
+    <text x="396" y="544" fill="#F2EDE3">#E0453A</text>
+    <text x="564" y="544" fill="#847D8D">teeth</text>
+
+    <text x="204" y="578" fill="#7B77EA">blue</text>
+    <text x="396" y="578" fill="#F2EDE3">#7B77EA</text>
+    <text x="564" y="578" fill="#847D8D">tail</text>
+
+    <text x="204" y="612" fill="#F2EDE3">foreground</text>
+    <text x="396" y="612" fill="#F2EDE3">#F2EDE3</text>
+    <text x="564" y="612" fill="#847D8D">paper</text>
+  </g>
+
+  <!-- palette strip -->
+  <g class="mono" font-size="10">
+    <rect x="180" y="664" width="56" height="30" fill="#0E0D10" stroke="#2E2A5C"/>
+    <rect x="240" y="664" width="56" height="30" fill="#E0453A"/>
+    <rect x="300" y="664" width="56" height="30" fill="#9BB05A"/>
+    <rect x="360" y="664" width="56" height="30" fill="#F0C43A"/>
+    <rect x="420" y="664" width="56" height="30" fill="#7B77EA"/>
+    <rect x="480" y="664" width="56" height="30" fill="#C777A8"/>
+    <rect x="540" y="664" width="56" height="30" fill="#58A8A8"/>
+    <rect x="600" y="664" width="56" height="30" fill="#F2EDE3"/>
+    <rect x="660" y="664" width="56" height="30" fill="#847D8D"/>
+    <rect x="720" y="664" width="56" height="30" fill="#FF6B5E"/>
+    <rect x="780" y="664" width="56" height="30" fill="#B7C96F"/>
+    <rect x="840" y="664" width="56" height="30" fill="#FFD75E"/>
+    <rect x="900" y="664" width="56" height="30" fill="#8F8BF0"/>
+    <rect x="960" y="664" width="56" height="30" fill="#E093BE"/>
+    <rect x="1020" y="664" width="56" height="30" fill="#7CC9C9"/>
+    <rect x="1080" y="664" width="56" height="30" fill="#FFFDF7"/>
+
+    <g fill="#847D8D" text-anchor="middle">
+      <text x="208" y="714">0</text><text x="268" y="714">1</text><text x="328" y="714">2</text>
+      <text x="388" y="714">3</text><text x="448" y="714">4</text><text x="508" y="714">5</text>
+      <text x="568" y="714">6</text><text x="628" y="714">7</text><text x="688" y="714">8</text>
+      <text x="748" y="714">9</text><text x="808" y="714">10</text><text x="868" y="714">11</text>
+      <text x="928" y="714">12</text><text x="988" y="714">13</text><text x="1048" y="714">14</text>
+      <text x="1108" y="714">15</text>
+    </g>
+  </g>
+
+  <text class="hand" font-size="26" x="1180" y="1060" fill="#847D8D" text-anchor="end" letter-spacing="1">basquiat · omarchy theme preview</text>
+</svg>
